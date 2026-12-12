@@ -668,6 +668,52 @@ no ADR-014, em 12/12/2026.
 - Análise crítica.
 - Rastreabilidade.
 
+## ADR-016 — Comunicação proporcional à complexidade
+
+Status: Aceita.
+Data: 12/12/2026.
+
+### Contexto
+
+Os relatórios iniciais de validação apresentaram
+informações relevantes, mas também extensão
+excessiva e repetição de conteúdo.
+
+### Decisão
+
+Adotar relatórios proporcionais à complexidade
+e aos riscos de cada tarefa.
+
+Separar a comunicação operacional do agente
+da documentação técnica e didática.
+
+### Alternativa
+
+Solicitar relatórios detalhados para todas
+as atividades de desenvolvimento.
+
+### Justificativa
+
+Reduzir o esforço de revisão, o consumo de contexto
+e a burocracia, preservando as evidências necessárias
+e a finalidade educacional do projeto.
+
+### Consequências
+
+- Comunicação mais objetiva.
+- Maior facilidade de revisão.
+- Menor repetição de informações.
+- Documentação aprofundada quando necessária.
+
+### Implementação
+
+Inclusão da seção de comunicação e relatórios
+no AGENTS.md.
+
+### Validação
+
+Avaliar a adequação dos próximos relatórios
+durante as tarefas de implementação.
 
 
 
