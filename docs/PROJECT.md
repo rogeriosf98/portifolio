@@ -1,0 +1,215 @@
+# Projeto — Portfólio profissional
+
+## 1. Visão geral
+
+Desenvolvimento de um portfólio profissional voltado
+à apresentação de projetos de software, desenvolvimento
+web e sistemas.
+
+O portfólio deverá demonstrar tanto o resultado visual
+dos projetos quanto seus aspectos técnicos, decisões
+de desenvolvimento e soluções implementadas.
+
+## 2. Objetivos - Finalidade
+
+- Construir uma presença profissional na área de TI.
+- Auxiliar na conquista de oportunidades de estágio.
+- Demonstrar conhecimentos técnicos aplicados.
+- Apresentar projetos comerciais e demonstrativos.
+- Documentar soluções e decisões de desenvolvimento.
+- Evoluir progressivamente para um portfólio full stack.
+
+## 3. Público-alvo
+
+- Recrutadores da área de tecnologia.
+- Gestores e líderes técnicos.
+- Desenvolvedores de software.
+- Empresas com oportunidades de estágio e nível júnior.
+
+A apresentação deverá permitir uma avaliação rápida
+dos projetos, oferecendo também acesso a informações
+técnicas mais aprofundadas.
+
+## 4. Estrutura da aplicação
+
+A versão inicial será desenvolvida como um site
+de página única (Single Page).
+
+A página será composta pelas seguintes seções:
+
+1. Header e navegação.
+2. Hero e apresentação profissional.
+3. Projetos.
+4. Backend e banco de dados.
+5. Sobre mim.
+6. Footer e contato.
+
+A arquitetura deverá permitir a inclusão futura
+de páginas individuais para projetos e estudos
+técnicos mais complexos.
+
+## 5. Apresentação dos projetos
+
+Os projetos deverão seguir um padrão visual e
+estrutural reutilizável.
+
+Cada projeto deverá apresentar:
+
+- Nome do projeto.
+- Descrição e contexto.
+- Tecnologias utilizadas.
+- Mock ou versão demonstrativa.
+- Repositório de código-fonte.
+- Vídeo de apresentação técnica.
+- Link para o projeto real em produção.
+
+No desktop, os elementos deverão ser organizados
+preferencialmente em linhas horizontais.
+
+Em dispositivos menores, a organização deverá
+ser adaptada para preservar a legibilidade.
+
+O componente deverá permitir a inclusão de novos
+projetos sem alterações significativas na estrutura.
+
+Recursos ainda indisponíveis deverão ser identificados
+claramente, sem links quebrados ou informações falsas.
+
+## 6. Projetos iniciais
+
+### 6.1. Império das Peças
+
+Projeto web comercial voltado ao segmento de autopeças.
+
+Entregáveis planejados:
+
+- Versão demonstrativa adaptada.
+- Repositório de código.
+- Vídeo de apresentação técnica.
+- Referência ao projeto comercial, quando autorizada.
+
+### 6.2. Loja de joias
+
+Projeto web comercial voltado ao segmento de joias,
+com mock existente e aguardando definições do cliente.
+
+Entregáveis planejados:
+
+- Versão demonstrativa independente.
+- Repositório de código.
+- Vídeo de apresentação técnica.
+- Referência ao projeto comercial, quando disponível
+  e autorizada.
+
+Os projetos comerciais originais deverão permanecer
+separados das versões demonstrativas.
+
+Não publicar informações privadas ou materiais
+de clientes sem autorização.
+
+## 7. Backend e banco de dados
+
+O portfólio deverá possuir uma seção destinada
+à apresentação de estudos técnicos e soluções
+relacionadas ao desenvolvimento de sistemas.
+
+Conteúdos previstos:
+
+- SQL e PostgreSQL.
+- Modelagem de banco de dados.
+- Relacionamentos e integridade de dados.
+- Node.js e Express.
+- Desenvolvimento de APIs REST.
+- Operações CRUD.
+- Autenticação e autorização.
+- Regras de negócio.
+- Testes e tratamento de erros.
+
+Cada conteúdo poderá apresentar:
+
+- Contexto do problema.
+- Solução adotada.
+- Justificativa técnica.
+- Trechos de código.
+- Diagramas, quando necessários.
+- Resultados e aprendizados.
+
+A apresentação inicial poderá utilizar componentes
+expansíveis, permitindo consultar os detalhes
+sem sobrecarregar a página.
+
+Os conteúdos serão adicionados conforme os estudos
+e as implementações forem realizados.
+
+## 8. Requisitos não funcionais
+
+### Responsividade
+
+O site deverá funcionar adequadamente em computadores,
+tablets e dispositivos móveis.
+
+### Acessibilidade
+
+Utilizar HTML semântico, navegação por teclado,
+textos alternativos e contraste adequado.
+
+### Desempenho
+
+Evitar recursos desnecessários, otimizar imagens
+e priorizar carregamento eficiente.
+
+### Manutenibilidade
+
+Manter código organizado, legível e com
+responsabilidades bem definidas.
+
+### Segurança e privacidade
+
+Não expor credenciais, dados privados ou
+informações comerciais sem autorização.
+
+### Identidade visual
+
+Priorizar uma interface clean, minimalista,
+profissional e centrada nos projetos.
+
+Cores, tipografia e demais elementos visuais
+serão definidos em etapa específica.
+
+## 9. Escopo da versão inicial (MVP)
+
+A primeira versão deverá conter:
+
+- Apresentação profissional.
+- Navegação entre seções.
+- Estrutura reutilizável de projetos.
+- Espaço para os dois projetos iniciais.
+- Seção de estudos técnicos.
+- Informações de contato.
+- Layout responsivo.
+- Publicação online.
+
+Não fazem parte do escopo inicial:
+
+- Backend próprio para o portfólio.
+- Banco de dados próprio para o portfólio.
+- Sistema de autenticação.
+- Painel administrativo do portfólio.
+- Frameworks JavaScript.
+- Funcionalidades sem necessidade definida.
+
+## 10. Evolução futura
+
+O portfólio será atualizado progressivamente com:
+
+- Novos projetos.
+- Estudos de backend e banco de dados.
+- APIs REST.
+- Aplicações full stack.
+- Vídeos explicativos.
+- Documentação técnica.
+- Estudos de caso.
+- Melhorias de arquitetura e qualidade.
+
+A evolução deverá respeitar as necessidades reais
+do projeto e os conhecimentos adquiridos.
