@@ -51,6 +51,8 @@ a conexão com o repositório remoto desde o início.
 - Repositório remoto configurado automaticamente.
 - Necessidade de realizar commits e push regularmente.
 
+
+
 ## ADR-002 — Visibilidade do repositório
 
 Status: Aceita.
@@ -81,6 +83,8 @@ e profissionais da área de tecnologia.
 - Transparência do processo de desenvolvimento.
 - Necessidade de revisar informações antes de publicá-las.
 - Proibição de versionar credenciais e dados privados.
+
+
 
 ## ADR-003 — Separação de responsabilidades
 
@@ -119,6 +123,8 @@ facilitando a leitura, manutenção e evolução do código.
 - Necessidade de integrar corretamente os recursos.
 - Possível modularização conforme o projeto crescer.
 
+
+
 ## ADR-004 — Desenvolvimento assistido por IA
 
 Status: Aceita.
@@ -154,6 +160,8 @@ e pela compreensão das soluções implementadas.
 - Possibilidade de erros ou complexidade desnecessária.
 - Responsabilidade humana pela aprovação final.
 
+
+
 ## ADR-005 — Instruções permanentes do agente
 
 Status: Aceita.
@@ -184,6 +192,8 @@ e fornecer contexto permanente ao agente.
 - Facilidade de manutenção das orientações.
 - Necessidade de manter o documento atualizado.
 - As instruções não substituem controles de segurança.
+
+
  
  ## ADR-006 — Separação da documentação
 
@@ -222,6 +232,8 @@ das informações, evitando duplicações desnecessárias.
 
 ## ADR-007 — Controle da autonomia do agente
 
+
+
 Status: Aceita.
 
 ### Contexto
@@ -256,6 +268,8 @@ e garantir a compreensão das implementações.
 
 ## ADR-008 — Tecnologias da versão inicial
 
+
+
 Status: Aceita.
 
 ### Contexto
@@ -289,6 +303,8 @@ sem necessidade definida.
 - Implementação manual de determinados componentes.
 - Possibilidade de adoção futura de frameworks.
 
+
+
 ## ADR-009 — Documentação dos requisitos
 
 Status: Aceita.
@@ -320,6 +336,8 @@ uma referência para implementação e validação.
 - Facilidade de criação de tarefas.
 - Necessidade de atualizar requisitos quando necessário.
 
+
+
 ## ADR-010 — Arquitetura de página única
 
 Status: Aceita.
@@ -350,6 +368,8 @@ da implementação inicial.
 - Facilidade de publicação.
 - Possível necessidade de páginas adicionais
   conforme o volume de conteúdo aumentar.
+
+
 
 ## ADR-011 — Componente de apresentação de projetos
 
@@ -389,6 +409,8 @@ a consistência visual e reduzir duplicações.
 - Possibilidade de geração dinâmica com JavaScript.
 - Necessidade de tratar recursos indisponíveis.
 - Necessidade de adaptar o layout a diferentes telas.
+
+
 
 ## ADR-012 — Requisitos de qualidade
 
@@ -430,6 +452,8 @@ e alinhada às boas práticas de desenvolvimento web.
 - Necessidade de testes e revisões.
 - Possível esforço adicional de implementação.
 
+
+
 ## ADR-013 — Desenvolvimento incremental
 
 Status: Aceita.
@@ -467,6 +491,66 @@ melhorias baseadas em necessidades reais.
 - Possibilidade de revisão da arquitetura futura.
 
 
+
+## ADR-014 — Política de exclusão do versionamento
+
+Status: Aceita.
+
+### Contexto
+
+O repositório público deverá conter somente arquivos
+relevantes ao desenvolvimento e à documentação
+do projeto.
+
+### Decisão
+
+Utilizar o arquivo .gitignore para excluir:
+
+- Arquivos gerados pelo sistema operacional.
+- Configurações locais dos editores.
+- Arquivos de variáveis de ambiente.
+- Dependências do Node.js.
+- Logs e arquivos temporários.
+
+Permitir o versionamento de .env.example,
+desde que não contenha informações sensíveis.
+
+### Alternativa
+
+Selecionar manualmente os arquivos que serão
+adicionados ao Git em cada commit.
+
+### Justificativa
+
+Reduzir o risco de versionamento acidental de
+informações privadas e arquivos desnecessários.
+
+Manter o repositório organizado e facilitar
+a reprodução do ambiente de desenvolvimento.
+
+### Consequências
+
+- Repositório mais organizado.
+- Menor risco de exposição acidental de credenciais.
+- Exclusão de dependências reproduzíveis.
+- Necessidade de revisar as regras conforme
+  o projeto evoluir.
+- Arquivos previamente rastreados não são
+  automaticamente removidos pelo .gitignore.
+
+### Implementação
+
+Arquivo .gitignore na raiz do repositório.
+
+### Validação
+
+Verificação das regras com git check-ignore
+e análise do estado do repositório com git status.
+
+Status da validação: pendente.
+
+
+
 ## ADR-XXX — Título da decisão
 
 Status: Proposta.
@@ -500,3 +584,4 @@ Quais arquivos e componentes foram afetados?
 Como verificamos o funcionamento da solução?
 
 ADR — Architecture Decision Record (Registro de Decisão Arquitetural).
+
