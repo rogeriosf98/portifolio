@@ -1,0 +1,502 @@
+ADR — Architecture Decision Record (Registro de Decisão Arquitetural).
+
+# Registro de decisões técnicas
+
+Este documento registra as principais decisões
+técnicas e arquiteturais do projeto de portfólio.
+
+Seu objetivo é preservar o contexto, as justificativas,
+as alternativas consideradas e as consequências
+das escolhas realizadas durante o desenvolvimento.
+
+Também servirá como material de estudo, revisão
+e compreensão da evolução do projeto.
+
+As decisões poderão ser revisadas conforme novas
+necessidades forem identificadas.
+
+## Status das decisões
+
+- Proposta: decisão ainda em avaliação.
+- Aceita: decisão aprovada para o projeto.
+- Substituída: decisão alterada por uma nova abordagem.
+
+## ADR-001 — Inicialização do repositório
+
+Status: Aceita.
+
+### Contexto
+
+O projeto será desenvolvido do zero e deverá possuir
+controle de versões desde sua criação.
+
+### Decisão
+
+Criar o repositório diretamente no GitHub e cloná-lo
+para o ambiente de desenvolvimento local.
+
+### Alternativa
+
+Inicializar o Git localmente e configurar posteriormente
+a conexão com o repositório remoto.
+
+### Justificativa
+
+Simplificar a configuração inicial e estabelecer
+a conexão com o repositório remoto desde o início.
+
+### Consequências
+
+- Histórico de desenvolvimento versionado.
+- Repositório remoto configurado automaticamente.
+- Necessidade de realizar commits e push regularmente.
+
+## ADR-002 — Visibilidade do repositório
+
+Status: Aceita.
+
+### Contexto
+
+O portfólio possui finalidade profissional e deverá
+demonstrar a evolução técnica do desenvolvedor.
+
+### Decisão
+
+Manter o repositório do portfólio público no GitHub.
+
+### Alternativa
+
+Manter o repositório privado durante o desenvolvimento
+e torná-lo público após a conclusão.
+
+### Justificativa
+
+Permitir a avaliação do código, da documentação
+e do histórico de desenvolvimento por recrutadores
+e profissionais da área de tecnologia.
+
+### Consequências
+
+- Maior visibilidade profissional.
+- Transparência do processo de desenvolvimento.
+- Necessidade de revisar informações antes de publicá-las.
+- Proibição de versionar credenciais e dados privados.
+
+## ADR-003 — Separação de responsabilidades
+
+Status: Aceita.
+
+### Contexto
+
+O projeto deverá possuir uma estrutura organizada,
+legível e preparada para manutenção.
+
+### Decisão
+
+Separar estrutura, apresentação e comportamento
+em arquivos e diretórios específicos.
+
+- HTML: estrutura e conteúdo.
+- CSS: apresentação visual e responsividade.
+- JavaScript: comportamento e interações.
+- Imagens: recursos visuais.
+- Documentação: requisitos e decisões técnicas.
+
+### Alternativa
+
+Concentrar HTML, CSS e JavaScript em um único arquivo.
+
+### Justificativa
+
+Aplicar o princípio de separação de responsabilidades,
+facilitando a leitura, manutenção e evolução do código.
+
+### Consequências
+
+- Melhor organização dos arquivos.
+- Facilidade de manutenção.
+- Possibilidade de reutilização.
+- Necessidade de integrar corretamente os recursos.
+- Possível modularização conforme o projeto crescer.
+
+## ADR-004 — Desenvolvimento assistido por IA
+
+Status: Aceita.
+
+### Contexto
+
+O projeto possui finalidade profissional e educacional,
+buscando desenvolver conhecimentos técnicos e
+experiência com ferramentas modernas de programação.
+
+### Decisão
+
+Utilizar ChatGPT para planejamento, explicações
+e documentação, e Codex para auxiliar na análise,
+implementação, revisão e testes do código.
+
+### Alternativas
+
+- Desenvolvimento exclusivamente manual.
+- Geração integral do projeto por inteligência artificial.
+
+### Justificativa
+
+Combinar produtividade com aprendizado, mantendo
+o desenvolvedor responsável pelas decisões técnicas
+e pela compreensão das soluções implementadas.
+
+### Consequências
+
+- Maior produtividade no desenvolvimento.
+- Aprendizado sobre agentes de programação.
+- Necessidade de revisar e testar código gerado.
+- Possibilidade de erros ou complexidade desnecessária.
+- Responsabilidade humana pela aprovação final.
+
+## ADR-005 — Instruções permanentes do agente
+
+Status: Aceita.
+
+### Contexto
+
+O agente de programação precisa conhecer as regras,
+restrições e padrões definidos para o projeto.
+
+### Decisão
+
+Utilizar o arquivo AGENTS.md na raiz do repositório
+para centralizar as instruções de trabalho do Codex.
+
+### Alternativa
+
+Repetir todas as orientações em cada prompt enviado.
+
+### Justificativa
+
+Manter consistência entre tarefas, reduzir repetições
+e fornecer contexto permanente ao agente.
+
+### Consequências
+
+- Maior consistência nas implementações.
+- Redução da repetição de instruções.
+- Facilidade de manutenção das orientações.
+- Necessidade de manter o documento atualizado.
+- As instruções não substituem controles de segurança.
+ 
+ ## ADR-006 — Separação da documentação
+
+Status: Aceita.
+
+### Contexto
+
+O projeto possui requisitos, instruções para agentes,
+decisões técnicas e informações de apresentação pública.
+
+### Decisão
+
+Separar a documentação em arquivos com finalidades
+específicas:
+
+- AGENTS.md: instruções do agente.
+- docs/PROJECT.md: requisitos e objetivos.
+- docs/DECISIONS.md: decisões técnicas.
+- README.md: apresentação pública do projeto.
+
+### Alternativa
+
+Concentrar todas as informações em um único documento.
+
+### Justificativa
+
+Facilitar a localização, compreensão e manutenção
+das informações, evitando duplicações desnecessárias.
+
+### Consequências
+
+- Documentação mais organizada.
+- Contexto direcionado para cada tarefa.
+- Facilidade de atualização.
+- Necessidade de manter consistência entre documentos.
+
+## ADR-007 — Controle da autonomia do agente
+
+Status: Aceita.
+
+### Contexto
+
+Agentes de programação podem modificar arquivos
+e executar comandos conforme suas permissões.
+
+### Decisão
+
+Trabalhar com tarefas delimitadas, permissões
+restritas e aprovação humana das alterações.
+
+O agente não deverá realizar commits, push,
+deploy ou alterações arquiteturais sem autorização.
+
+### Alternativa
+
+Permitir que o agente execute alterações
+com maior autonomia.
+
+### Justificativa
+
+Preservar o controle do projeto, reduzir riscos
+e garantir a compreensão das implementações.
+
+### Consequências
+
+- Maior controle sobre as alterações.
+- Redução de mudanças fora do escopo.
+- Necessidade de revisão humana.
+- Possível aumento do tempo de validação.
+
+## ADR-008 — Tecnologias da versão inicial
+
+Status: Aceita.
+
+### Contexto
+
+O portfólio deverá ser simples, funcional e adequado
+ao estágio atual de aprendizado do desenvolvedor.
+
+### Decisão
+
+Utilizar HTML5, CSS3 e JavaScript puro,
+sem frameworks ou dependências externas inicialmente.
+
+### Alternativas
+
+- React.
+- Next.js.
+- Bootstrap.
+- Tailwind CSS.
+
+### Justificativa
+
+Consolidar os fundamentos do desenvolvimento web,
+reduzir a complexidade inicial e evitar dependências
+sem necessidade definida.
+
+### Consequências
+
+- Maior contato com os fundamentos da web.
+- Menor complexidade de configuração.
+- Ausência de dependências iniciais.
+- Implementação manual de determinados componentes.
+- Possibilidade de adoção futura de frameworks.
+
+## ADR-009 — Documentação dos requisitos
+
+Status: Aceita.
+
+### Contexto
+
+O portfólio possui objetivos profissionais,
+funcionalidades planejadas e requisitos de qualidade.
+
+### Decisão
+
+Centralizar a especificação do projeto
+no arquivo docs/PROJECT.md.
+
+### Alternativa
+
+Manter os requisitos apenas nas conversas
+e instruções individuais de desenvolvimento.
+
+### Justificativa
+
+Preservar o contexto do projeto e estabelecer
+uma referência para implementação e validação.
+
+### Consequências
+
+- Maior clareza sobre o produto.
+- Redução de interpretações incorretas.
+- Facilidade de criação de tarefas.
+- Necessidade de atualizar requisitos quando necessário.
+
+## ADR-010 — Arquitetura de página única
+
+Status: Aceita.
+
+### Contexto
+
+O portfólio deverá permitir uma avaliação rápida
+dos projetos e das informações profissionais.
+
+### Decisão
+
+Desenvolver inicialmente um site de página única,
+organizado em seções com navegação interna.
+
+### Alternativa
+
+Desenvolver desde o início um site com múltiplas páginas.
+
+### Justificativa
+
+Simplificar a navegação e reduzir a complexidade
+da implementação inicial.
+
+### Consequências
+
+- Navegação direta entre seções.
+- Menor complexidade inicial.
+- Facilidade de publicação.
+- Possível necessidade de páginas adicionais
+  conforme o volume de conteúdo aumentar.
+
+## ADR-011 — Componente de apresentação de projetos
+
+Status: Aceita.
+
+### Contexto
+
+O portfólio deverá apresentar múltiplos projetos
+com organização visual consistente.
+
+### Decisão
+
+Adotar uma estrutura reutilizável contendo:
+
+- Nome, descrição e tecnologias.
+- Mock ou versão demonstrativa.
+- Código-fonte.
+- Vídeo explicativo.
+- Projeto real em produção.
+
+Priorizar linhas horizontais no desktop e
+uma disposição adaptada em dispositivos menores.
+
+### Alternativa
+
+Criar estruturas independentes para cada projeto.
+
+### Justificativa
+
+Facilitar a inclusão de novos projetos, preservar
+a consistência visual e reduzir duplicações.
+
+### Consequências
+
+- Padronização da apresentação.
+- Maior facilidade de manutenção.
+- Possibilidade de geração dinâmica com JavaScript.
+- Necessidade de tratar recursos indisponíveis.
+- Necessidade de adaptar o layout a diferentes telas.
+
+## ADR-012 — Requisitos de qualidade
+
+Status: Aceita.
+
+### Contexto
+
+O portfólio deverá apresentar qualidade técnica
+além de suas funcionalidades principais.
+
+### Decisão
+
+Considerar requisitos funcionais e não funcionais
+durante o desenvolvimento.
+
+Priorizar:
+
+- Responsividade.
+- Acessibilidade.
+- Desempenho.
+- Manutenibilidade.
+- Segurança e privacidade.
+- Consistência visual.
+
+### Alternativa
+
+Priorizar exclusivamente a aparência e as
+funcionalidades visíveis.
+
+### Justificativa
+
+Construir uma aplicação utilizável, organizada
+e alinhada às boas práticas de desenvolvimento web.
+
+### Consequências
+
+- Melhor experiência de utilização.
+- Maior qualidade técnica.
+- Necessidade de testes e revisões.
+- Possível esforço adicional de implementação.
+
+## ADR-013 — Desenvolvimento incremental
+
+Status: Aceita.
+
+### Contexto
+
+O portfólio deverá evoluir juntamente com
+os conhecimentos técnicos do desenvolvedor.
+
+### Decisão
+
+Desenvolver inicialmente um MVP estático,
+funcional, responsivo e publicável.
+
+Adicionar novos projetos, estudos técnicos,
+APIs e aplicações full stack progressivamente.
+
+### Alternativa
+
+Desenvolver todas as funcionalidades planejadas
+antes da primeira publicação.
+
+### Justificativa
+
+Reduzir o tempo até a primeira entrega,
+evitar complexidade prematura e permitir
+melhorias baseadas em necessidades reais.
+
+### Consequências
+
+- Publicação antecipada do portfólio.
+- Possibilidade de iniciar candidaturas mais cedo.
+- Evolução contínua da aplicação.
+- Necessidade de manutenção e atualizações.
+- Possibilidade de revisão da arquitetura futura.
+
+
+## ADR-XXX — Título da decisão
+
+Status: Proposta.
+
+### Contexto
+
+Qual problema estamos tentando resolver?
+
+### Decisão
+
+Qual solução foi escolhida?
+
+### Alternativas
+
+Quais outras abordagens foram consideradas?
+
+### Justificativa
+
+Por que essa solução foi escolhida?
+
+### Consequências
+
+Quais são os benefícios, limitações e impactos?
+
+### Implementação
+
+Quais arquivos e componentes foram afetados?
+
+### Validação
+
+Como verificamos o funcionamento da solução?
+
+ADR — Architecture Decision Record (Registro de Decisão Arquitetural).
