@@ -542,12 +542,145 @@ a reprodução do ambiente de desenvolvimento.
 
 Arquivo .gitignore na raiz do repositório.
 
+
+
 ### Validação
 
-Verificação das regras com git check-ignore
-e análise do estado do repositório com git status.
+Data: 12/12/2026.
 
-Status da validação: pendente.
+Método: análise assistida pelo Codex,
+com execução de comandos do Git e revisão humana.
+
+Comandos utilizados:
+
+- git check-ignore
+- git ls-files
+- git ls-files -ci --exclude-standard
+- git ls-files -ci --exclude-from=.gitignore
+- git --no-optional-locks status
+
+Resultados:
+
+- 18 caminhos testados.
+- 12 caminhos ignorados.
+- 6 caminhos não ignorados.
+- 11 de 11 regras validadas.
+- Nenhum comportamento inesperado.
+- Nenhum arquivo rastreado indevidamente.
+- Nenhuma alteração realizada pelo agente.
+
+### Observações
+
+As regras relacionadas ao Node.js e às variáveis
+de ambiente serão mantidas preventivamente.
+
+As configurações locais dos editores permanecerão
+excluídas nesta fase do projeto.
+
+O arquivo .env.example será adotado como convenção
+para futuros exemplos de variáveis de ambiente.
+
+### Limitações da validação
+
+Os testes foram realizados no ambiente Windows.
+
+Não houve auditoria do histórico de commits
+em busca de credenciais.
+
+Não foi realizada atualização da referência remota
+por meio de git fetch.
+
+### Resultado final
+
+Validação: aprovada.
+
+Nenhuma alteração adicional no .gitignore
+é necessária neste momento.
+
+
+## ADR-015 — Validação assistida por agentes
+
+Status: Aceita.
+
+### Contexto
+
+O desenvolvimento utiliza agentes de inteligência
+artificial para auxiliar na implementação e revisão
+das soluções técnicas.
+
+É necessário garantir que as recomendações e
+implementações sejam verificadas antes da aprovação.
+
+### Decisão
+
+Utilizar o Codex para realizar análises técnicas,
+executar testes e apresentar evidências dos resultados.
+
+As tarefas de validação deverão possuir escopo,
+restrições e critérios de conclusão definidos.
+
+Quando a finalidade for exclusivamente analítica,
+solicitar uma execução somente de leitura.
+
+### Alternativas
+
+- Validação exclusivamente manual.
+- Aprovação automática das recomendações do agente.
+- Validação sem critérios previamente definidos.
+
+### Justificativa
+
+Combinar a capacidade de análise do agente com
+a supervisão humana, reduzindo riscos e ampliando
+o aprendizado durante o desenvolvimento.
+
+### Metodologia
+
+1. Definir o objetivo da análise.
+2. Delimitar o escopo.
+3. Definir as restrições.
+4. Solicitar testes e evidências.
+5. Interpretar os resultados.
+6. Avaliar as recomendações.
+7. Registrar as conclusões.
+8. Aprovar ou solicitar correções.
+
+### Consequências
+
+- Maior rastreabilidade das validações.
+- Redução de alterações fora do escopo.
+- Aprendizado de ferramentas e comandos.
+- Necessidade de interpretação dos relatórios.
+- Responsabilidade humana pela aprovação final.
+
+### Primeira aplicação
+
+Validação do arquivo .gitignore, registrada
+no ADR-014, em 12/12/2026.
+
+### Conceitos aplicados
+
+- Human-in-the-loop.
+- Context Engineering.
+- Prompt Engineering.
+- Validação de software.
+- Delimitação de escopo.
+- Análise crítica.
+- Rastreabilidade.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

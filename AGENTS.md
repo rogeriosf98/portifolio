@@ -71,3 +71,29 @@ Após cada implementação, apresentar:
 Não declarar testes como concluídos sem executá-los.
 
 Utilizar explicações em português brasileiro.
+
+## 6. Comunicação e relatórios
+
+Manter os relatórios objetivos e proporcionais
+à complexidade da tarefa.
+
+Para tarefas comuns, apresentar:
+
+- Resumo da implementação.
+- Arquivos modificados.
+- Decisões técnicas relevantes.
+- Conceitos aplicados.
+- Testes realizados e resultados.
+- Pendências e limitações.
+
+Evitar repetições e informações desnecessárias.
+
+Produzir relatórios detalhados quando solicitados
+ou quando a complexidade e os riscos justificarem.
+
+Não inventar informações pessoais, profissionais,
+acadêmicas ou comerciais.
+
+Quando uma informação necessária não estiver
+disponível, registrar a pendência ou solicitar
+esclarecimento.
