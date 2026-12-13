@@ -716,10 +716,106 @@ Avaliar a adequação dos próximos relatórios
 durante as tarefas de implementação.
 
 
+## ADR-017 — Estrutura semântica e integração inicial
+
+Status: Aceita.
+Data: 13/12/2026.
+
+### Contexto
+
+O portfólio necessita de uma estrutura HTML inicial
+que permita a implementação progressiva de seus
+componentes, estilos e comportamentos.
+
+### Decisão
+
+Utilizar elementos semânticos do HTML5 para
+organizar as principais regiões da página.
+
+Adotar header, nav, main, section e footer.
+
+Utilizar identificadores únicos e links de âncora
+para a navegação interna.
+
+Vincular os arquivos CSS e JavaScript por meio
+de caminhos relativos.
+
+Carregar o JavaScript externo utilizando defer.
+
+### Alternativas
+
+- Utilizar exclusivamente elementos div.
+- Implementar a navegação utilizando JavaScript.
+- Carregar o script de maneira bloqueante.
+
+### Justificativa
+
+Aproveitar funcionalidades nativas do navegador,
+preservar a organização semântica, facilitar
+a acessibilidade e manter a separação
+de responsabilidades.
+
+### Consequências
+
+- Estrutura inicial organizada e extensível.
+- Navegação independente de JavaScript.
+- Hierarquia lógica de conteúdo.
+- Integração entre HTML, CSS e JavaScript.
+- Execução do script após a análise do HTML.
+
+### Implementação
+
+Arquivo index.html.
+
+TASK-003 — Estrutura HTML inicial.
+
+### Validação
+
+Revisão estática do código: aprovada.
+
+Validação no navegador: pendente.
+
+Verificação das alterações no Git: pendente.
 
 
+## ADR-018 — Convenções de nomenclatura CSS
 
+Status: Aceita.
+Data: 13/12/2026.
 
+### Contexto
+
+O desenvolvimento dos componentes exige classes
+consistentes, descritivas e reutilizáveis.
+
+### Decisão
+
+Utilizar nomes de classes em inglês, seguindo
+a convenção kebab-case.
+
+Priorizar nomes relacionados à responsabilidade
+dos componentes, evitando nomes baseados
+exclusivamente em características visuais.
+
+### Justificativa
+
+Facilitar a leitura, estilização, manutenção
+e reutilização das estruturas HTML.
+
+### Exemplos
+
+- site-header
+- header-container
+- site-nav
+- nav-list
+- nav-link
+
+### Consequências
+
+Maior consistência entre HTML, CSS e JavaScript.
+
+A convenção deverá ser respeitada nas próximas
+implementações.
 
 
 
