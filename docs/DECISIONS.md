@@ -818,6 +818,54 @@ A convenção deverá ser respeitada nas próximas
 implementações.
 
 
+## ADR-019 — Estrutura reutilizável dos projetos
+
+Status: Aceita.
+Data: 13/12/2026.
+
+### Contexto
+
+O portfólio necessita apresentar diferentes projetos
+utilizando uma estrutura consistente e reutilizável.
+
+### Decisão
+
+Representar cada projeto por meio de um article,
+separando suas informações textuais dos recursos
+de demonstração.
+
+Utilizar classes compartilhadas entre os projetos.
+
+Manter inicialmente a renderização estática em HTML.
+
+Representar recursos indisponíveis por informações
+textuais, sem links fictícios.
+
+### Alternativas
+
+- Estruturas independentes para cada projeto.
+- Renderização dinâmica utilizando JavaScript.
+
+### Justificativa
+
+Facilitar a manutenção, a reutilização dos estilos
+e a inclusão de novos projetos, evitando complexidade
+prematura.
+
+### Consequências
+
+- Padronização dos componentes.
+- Reutilização das regras CSS.
+- Independência inicial de JavaScript.
+- Possibilidade de evolução para renderização dinâmica.
+
+### Implementação
+
+TASK-007 — Componente de projetos.
+
+### Validação
+
+Pendente de implementação e revisão.
 
 
 
