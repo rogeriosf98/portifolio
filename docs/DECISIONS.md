@@ -716,6 +716,7 @@ Avaliar a adequação dos próximos relatórios
 durante as tarefas de implementação.
 
 
+
 ## ADR-017 — Estrutura semântica e integração inicial
 
 Status: Aceita.
@@ -778,6 +779,8 @@ Validação no navegador: pendente.
 Verificação das alterações no Git: pendente.
 
 
+
+
 ## ADR-018 — Convenções de nomenclatura CSS
 
 Status: Aceita.
@@ -816,6 +819,7 @@ Maior consistência entre HTML, CSS e JavaScript.
 
 A convenção deverá ser respeitada nas próximas
 implementações.
+
 
 
 ## ADR-019 — Estrutura reutilizável dos projetos
@@ -869,6 +873,95 @@ Pendente de implementação e revisão.
 
 
 
+
+## ADR-020 — Utilização de componentes expansíveis nativos do HTML
+
+**Status:** Aceita  
+**Data:** 13/12/2026
+
+### Contexto
+
+A seção Backend e banco de dados do portfólio precisa apresentar diferentes estudos técnicos de maneira organizada, permitindo que o visitante consulte informações adicionais sem sobrecarregar visualmente a página.
+
+O projeto também prioriza simplicidade, acessibilidade, manutenção e utilização de recursos nativos do navegador.
+
+### Decisão
+
+Utilizar os elementos semânticos `details` e `summary` do HTML5 para implementar os componentes expansíveis da seção.
+
+Cada estudo será representado por um elemento `details`, contendo:
+
+- Um `summary` com o título do estudo.
+- Um agrupamento interno com a descrição e o estado da documentação.
+
+A abertura e o fechamento dos componentes serão realizados pelo comportamento nativo do navegador, sem necessidade de JavaScript.
+
+### Alternativas consideradas
+
+1. Implementar componentes expansíveis utilizando `div`, eventos JavaScript e manipulação do DOM.
+2. Utilizar bibliotecas externas para criar componentes de acordeão.
+3. Apresentar todos os conteúdos permanentemente expandidos.
+
+### Justificativa
+
+A solução nativa atende aos requisitos atuais com menor complexidade de implementação.
+
+Além disso, oferece suporte básico à interação por teclado, reduz a quantidade de código JavaScript e facilita a manutenção.
+
+A decisão também está alinhada ao princípio de utilizar funcionalidades nativas da plataforma web antes de introduzir soluções personalizadas.
+
+### Consequências
+
+- Menor necessidade de JavaScript.
+- Estrutura HTML mais simples e semântica.
+- Comportamento expansível disponível independentemente de scripts.
+- Possibilidade de personalização visual com CSS.
+- Necessidade de verificar a experiência de navegação por teclado e a apresentação visual após a estilização.
+- Possibilidade de evolução futura caso sejam necessários comportamentos mais complexos.
+
+### Implementação
+
+**Arquivo:** `index.html`  
+**Tarefa:** TASK-008 — Seção Backend e banco de dados.
+
+Estrutura utilizada:
+
+```html
+<details class="study-item">
+    <summary class="study-title">
+        SQL e PostgreSQL
+    </summary>
+
+    <div class="study-content">
+        <p class="study-description">
+            Conteúdo do estudo.
+        </p>
+    </div>
+</details>
+```
+
+### Validação
+
+- Estrutura HTML: revisada estaticamente.
+- Utilização de `details` e `summary`: confirmada no código compartilhado.
+- Funcionamento no navegador: pendente de confirmação.
+- Testes de acessibilidade e navegação por teclado: pendentes.
+
+## ADR-021 — Fundamentos globais e variáveis CSS
+
+Status: implementação concluída, revisão estática aprovada; validação visual e sintática automatizada pendentes.
+
+Decisão: reset moderado, variáveis globais, fonte do sistema, containers compartilhados e estilos com baixa especificidade.
+
+
+
+## ADR-022 — Organização inicial em arquivo CSS único
+
+Status: aceita para a fase inicial.
+
+Decisão: manter style.css organizado por responsabilidades, permitindo modularização quando a complexidade justificar.
+
+Esses registros podem ser adicionados ao docs/DECISIONS.md no próximo momento de consolidação da documentação.
 
 
 
