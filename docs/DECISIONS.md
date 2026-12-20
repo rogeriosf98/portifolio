@@ -964,6 +964,67 @@ Decisão: manter style.css organizado por responsabilidades, permitindo modulari
 Esses registros podem ser adicionados ao docs/DECISIONS.md no próximo momento de consolidação da documentação.
 
 
+## ADR-023 — Layout flexível do Header e navegação
+
+**Status:** Aceita  
+**Data:** 20/12/2026
+
+### Contexto
+
+O portfólio necessita de um cabeçalho organizado, com identidade profissional e navegação clara, mantendo uma apresentação minimalista e adaptável a diferentes larguras de tela.
+
+### Decisão
+
+Utilizar CSS Flexbox para organizar a identidade textual e a navegação principal.
+
+Adotar `flex-wrap: wrap` para permitir a reorganização dos elementos em telas menores, sem implementar inicialmente um menu hambúrguer.
+
+Utilizar espaçamentos e bordas discretos, aproveitando as variáveis globais do projeto.
+
+### Alternativas consideradas
+
+- Utilizar CSS Grid para o cabeçalho.
+- Criar um menu mobile com JavaScript.
+- Definir larguras fixas para os elementos.
+
+### Justificativa
+
+Flexbox atende à necessidade de distribuição horizontal e adaptação dos elementos com menor complexidade.
+
+A abordagem evita a introdução prematura de JavaScript e mantém a navegação disponível em diferentes dispositivos.
+
+### Consequências
+
+- Header organizado e reutilizável.
+- Navegação horizontal em telas amplas.
+- Reorganização automática em telas menores.
+- Menor complexidade de implementação.
+- Necessidade de avaliar visualmente a quebra de linhas em dispositivos pequenos.
+
+### Implementação
+
+**Arquivo:** `assets/css/style.css`  
+**Tarefa:** TASK-010.2 — Header e navegação.
+
+Classes principais:
+
+- `.site-header`
+- `.header-container`
+- `.site-brand`
+- `.nav-list`
+- `.nav-link`
+
+### Validação
+
+Segundo o relatório do Codex:
+
+- Chrome, 1440 px: navegação horizontal.
+- Chrome, 375 px: navegação em duas linhas.
+- Chrome, 320 px: ausência de rolagem horizontal.
+- `git diff --check`: sem erros.
+- Inspeção visual manual: pendente.
+- Navegação completa por teclado: pendente.
+
 
 
 
