@@ -1095,6 +1095,48 @@ Segundo o relatório do Codex:
 
 
 
+## ADR-024 - Arquitetura multipágina do portfólio
+
+Status: Aceita.
+
+Esta decisão substitui a arquitetura de página única da ADR-010
+e preserva a navegação interna da página inicial.
+
+### Contexto
+
+A página inicial precisa permitir uma avaliação rápida dos projetos.
+As apresentações técnicas e os estudos precisam de espaço para crescer
+sem alongar a vitrine.
+
+### Decisão
+
+- Manter `index.html` como vitrine, com a prévia dos quatro recursos
+  de cada projeto (Mock/Demonstração, Código-fonte, Vídeo e Produção).
+- Criar uma página HTML em `projetos/` para cada projeto web.
+- Reunir os estudos e futuros projetos práticos de backend em
+  `backend-e-banco-de-dados.html`, com uma âncora para cada tema.
+- Preservar `details` e `summary` na seção de estudos da vitrine.
+- Usar links HTML nativos, caminhos relativos e âncoras.
+  A navegação nesta fase dispensa JavaScript.
+
+### Justificativa
+
+Cada projeto web pode receber sua própria apresentação técnica.
+Uma página comum facilita a consulta a temas relacionados de backend
+e permite acessar cada seção diretamente pelo endereço.
+
+### Consequências
+
+As prévias e as páginas de detalhes precisam manter as descrições e a
+disponibilidade dos recursos consistentes. Alterações de caminhos ou
+identificadores exigem a revisão dos links correspondentes.
+
+### Implementação
+
+A TASK-012.1 cria as três páginas iniciais, os links de retorno e o
+índice de temas de backend. Os links de saída da vitrine serão
+adicionados em uma etapa posterior.
+
 ## ADR-XXX — Título da decisão
 
 Status: Proposta.

@@ -32,10 +32,12 @@ técnicas mais aprofundadas.
 
 ## 4. Estrutura da aplicação
 
-A versão inicial será desenvolvida como um site
-de página única (Single Page).
+O portfólio evolui de uma página única para um site
+multipágina em HTML. A página inicial (`index.html`)
+continua como vitrine para uma avaliação rápida dos projetos
+e da apresentação profissional.
 
-A página será composta pelas seguintes seções:
+A página inicial mantém as seguintes seções:
 
 1. Header e navegação.
 2. Hero e apresentação profissional.
@@ -44,9 +46,31 @@ A página será composta pelas seguintes seções:
 5. Sobre mim.
 6. Footer e contato.
 
-A arquitetura deverá permitir a inclusão futura
-de páginas individuais para projetos e estudos
-técnicos mais complexos.
+### 4.1. Páginas de detalhes
+
+Cada projeto web tem uma página em `projetos/` para reunir
+a descrição, a apresentação técnica e a disponibilidade dos
+quatro recursos. As páginas iniciais são
+`projetos/imperio-das-pecas.html` e `projetos/loja-de-joias.html`.
+A vitrine preserva a prévia dos quatro recursos de cada projeto.
+
+A página `backend-e-banco-de-dados.html` reúne todos os estudos
+de backend e banco de dados. Cada tema tem uma seção própria.
+A mesma página reserva espaço para futuros projetos práticos.
+
+### 4.2. Navegação
+
+As páginas de detalhes usam links HTML relativos para retornar
+ao início ou à seção de origem, em `index.html#projetos` ou
+`index.html#backend-e-banco-de-dados`. O índice de temas da
+página de backend usa âncoras no próprio documento.
+
+Em uma etapa posterior, cada projeto na vitrine terá um link
+para sua página. Os estudos manterão os elementos `details` e
+`summary` e receberão links para as âncoras da página de backend
+(`#sql-e-postgresql`, `#modelagem-de-banco-de-dados`,
+`#nodejs-e-express` e `#apis-rest`). A navegação funcionará
+sem JavaScript.
 
 ## 5. Apresentação dos projetos
 
@@ -134,9 +158,9 @@ Cada conteúdo poderá apresentar:
 - Diagramas, quando necessários.
 - Resultados e aprendizados.
 
-A apresentação inicial poderá utilizar componentes
-expansíveis, permitindo consultar os detalhes
-sem sobrecarregar a página.
+Na página inicial, os componentes expansíveis permitem
+consultar a introdução de cada tema. O conteúdo detalhado
+ficará na página compartilhada de backend e banco de dados.
 
 Os conteúdos serão adicionados conforme os estudos
 e as implementações forem realizados.
