@@ -168,9 +168,27 @@ de clientes sem autorização.
 
 ## 7. Backend e banco de dados
 
-O portfólio deverá possuir uma seção destinada
-à apresentação de estudos técnicos e soluções
-relacionadas ao desenvolvimento de sistemas.
+A página `backend-e-banco-de-dados.html` reúne os estudos em
+um único documento. O cabeçalho permite voltar ao portfólio
+ou à seção de estudos da página inicial.
+
+Após o título e a introdução, um índice aponta para quatro
+seções abertas, nesta ordem:
+
+1. SQL e PostgreSQL.
+2. Modelagem de banco de dados.
+3. Node.js e Express.
+4. APIs REST.
+
+O índice e os links da página inicial usam as mesmas âncoras.
+Cada seção `.technical-topic` tem um título e uma área
+`.topic-content` com a descrição e o estado da documentação.
+Essa área poderá receber exemplos de código, diagramas e links
+para projetos relacionados. Em telas estreitas, o conteúdo
+fica abaixo do título.
+
+A seção `#projetos-praticos`, antes do rodapé, reserva espaço
+para futuros projetos de backend.
 
 Conteúdos previstos:
 
@@ -193,9 +211,7 @@ Cada conteúdo poderá apresentar:
 - Diagramas, quando necessários.
 - Resultados e aprendizados.
 
-Na página inicial, os componentes expansíveis permitem
-consultar a introdução de cada tema. O conteúdo detalhado
-ficará na página compartilhada de backend e banco de dados.
+Os componentes expansíveis ficam apenas na página inicial.
 
 Os conteúdos serão adicionados conforme os estudos
 e as implementações forem realizados.

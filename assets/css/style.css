@@ -303,14 +303,16 @@ img {
     gap: var(--space-lg);
 }
 
-.project-intro h1 {
+.project-intro h1,
+.backend-intro h1 {
     margin: 0 0 var(--space-sm);
     font-size: clamp(2.125rem, 5vw, 3.5rem);
     letter-spacing: -0.035em;
     text-wrap: balance;
 }
 
-.project-intro .project-description {
+.project-intro .project-description,
+.backend-intro p {
     max-width: 60ch;
     color: var(--color-link);
     font-size: clamp(1rem, 2vw, 1.25rem);
@@ -430,6 +432,58 @@ img {
     display: inline-block;
     margin-top: var(--space-md);
     font-weight: 600;
+}
+
+/* Página de Backend e banco de dados */
+.backend-intro p {
+    margin: 0;
+}
+
+.topic-index ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md) var(--space-lg);
+    margin-block: var(--space-lg);
+    padding: 0;
+    list-style: none;
+    font-weight: 600;
+}
+
+.technical-topic {
+    display: grid;
+    gap: var(--space-md) var(--space-lg);
+    padding-block: var(--space-lg);
+    border-top: var(--border-default);
+    scroll-margin-top: var(--space-md);
+}
+
+.technical-topic h2 {
+    margin: 0;
+    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    text-wrap: balance;
+}
+
+.technical-topic:target h2 {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 2px;
+}
+
+.topic-content {
+    min-width: 0;
+    max-width: 65ch;
+}
+
+@media (max-width: 48rem) {
+    .topic-index ul {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 56rem) {
+    .technical-topic {
+        grid-template-columns: 1fr 2fr;
+    }
 }
 
 /* Sobre mim */

@@ -12,15 +12,20 @@
         <div class="header-container">
             <a class="site-brand" href="index.html">Portfólio</a>
             <nav class="site-nav" aria-label="Principal">
-                <a class="nav-link" href="index.html#backend-e-banco-de-dados">Voltar aos estudos</a>
+                <a class="nav-link" href="index.html#backend-e-banco-de-dados">
+                    <span aria-hidden="true">←</span> Voltar aos estudos
+                </a>
             </nav>
         </div>
     </header>
 
     <main class="studies-container">
-        <h1>Backend e banco de dados</h1>
+        <header class="backend-intro">
+            <h1>Backend e banco de dados</h1>
+            <p>Estudos sobre como organizar e consultar dados, definir rotas e desenvolver APIs.</p>
+        </header>
 
-        <nav aria-label="Temas de estudo">
+        <nav class="topic-index" aria-label="Temas de estudo">
             <ul>
                 <li><a href="#sql-e-postgresql">SQL e PostgreSQL</a></li>
                 <li><a href="#modelagem-de-banco-de-dados">Modelagem de banco de dados</a></li>
@@ -29,33 +34,41 @@
             </ul>
         </nav>
 
-        <section id="sql-e-postgresql" class="study-content">
+        <section id="sql-e-postgresql" class="technical-topic">
             <h2>SQL e PostgreSQL</h2>
-            <p class="study-description">Como usar SQL para filtrar, combinar e agrupar dados em tabelas do PostgreSQL.</p>
-            <p class="study-status">Documentação técnica em preparação.</p>
+            <div class="topic-content">
+                <p class="study-description">Como usar SQL para filtrar, combinar e agrupar dados em tabelas do PostgreSQL.</p>
+                <p class="study-status">Documentação técnica em preparação.</p>
+            </div>
         </section>
 
-        <section id="modelagem-de-banco-de-dados" class="study-content">
+        <section id="modelagem-de-banco-de-dados" class="technical-topic">
             <h2>Modelagem de banco de dados</h2>
-            <p class="study-description">Como representar entidades e relacionamentos com tabelas, chaves primárias e chaves estrangeiras.</p>
-            <p class="study-status">Documentação técnica em preparação.</p>
+            <div class="topic-content">
+                <p class="study-description">Como representar entidades e relacionamentos com tabelas, chaves primárias e chaves estrangeiras.</p>
+                <p class="study-status">Documentação técnica em preparação.</p>
+            </div>
         </section>
 
-        <section id="nodejs-e-express" class="study-content">
+        <section id="nodejs-e-express" class="technical-topic">
             <h2>Node.js e Express</h2>
-            <p class="study-description">Como definir rotas com Express para receber requisições HTTP e enviar respostas em uma aplicação Node.js.</p>
-            <p class="study-status">Documentação técnica em preparação.</p>
+            <div class="topic-content">
+                <p class="study-description">Como definir rotas com Express para receber requisições HTTP e enviar respostas em uma aplicação Node.js.</p>
+                <p class="study-status">Documentação técnica em preparação.</p>
+            </div>
         </section>
 
-        <section id="apis-rest" class="study-content">
+        <section id="apis-rest" class="technical-topic">
             <h2>APIs REST</h2>
-            <p class="study-description">Como identificar recursos por URLs e usar métodos HTTP para consultar, criar, atualizar e excluir dados.</p>
-            <p class="study-status">Documentação técnica em preparação.</p>
+            <div class="topic-content">
+                <p class="study-description">Como identificar recursos por URLs e usar métodos HTTP para consultar, criar, atualizar e excluir dados.</p>
+                <p class="study-status">Documentação técnica em preparação.</p>
+            </div>
         </section>
 
-        <section id="projetos-praticos">
+        <section id="projetos-praticos" class="technical-topic">
             <h2>Projetos práticos de backend</h2>
-            <p>Nenhum projeto prático publicado nesta página.</p>
+            <p class="study-description">Nenhum projeto prático publicado nesta página.</p>
         </section>
     </main>
 
