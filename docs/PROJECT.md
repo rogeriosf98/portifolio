@@ -67,16 +67,20 @@ ao início ou à seção de origem, em `index.html#projetos` ou
 `index.html#backend-e-banco-de-dados`. O índice de temas da
 página de backend usa âncoras no próprio documento.
 
-Na vitrine, cada `article` contém um único link que ocupa a linha
-inteira e abre a página do projeto. Os quatro recursos são prévias
-informativas. Quando disponíveis, seus links ficarão na página
-individual.
+Na vitrine, o título e o link “Ver projeto” de cada `article`
+abrem a mesma página individual. O restante da linha permite
+selecionar e copiar texto sem acionar a navegação. Os quatro
+recursos são prévias informativas. Quando disponíveis, seus
+links ficarão na página individual.
 
 Cada `summary` abre ou recolhe seu `details`. Dentro do estudo
 expandido, um link leva à seção correspondente da página de backend
 (`#sql-e-postgresql`, `#modelagem-de-banco-de-dados`,
 `#nodejs-e-express` e `#apis-rest`). A navegação usa HTML nativo
 e funciona sem JavaScript.
+
+Ao voltar pelo histórico do navegador, o estudo pode estar
+recolhido. O portfólio não armazena o estado dos elementos `details`.
 
 ## 5. Apresentação dos projetos
 
