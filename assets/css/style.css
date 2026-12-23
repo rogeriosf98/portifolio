@@ -126,3 +126,65 @@ img {
 .site-header a:not(:hover, :focus-visible) {
     text-decoration: none;
 }
+
+/* Hero */
+.hero {
+    border-bottom: var(--border-default);
+}
+
+.hero-container {
+    padding-block: clamp(3rem, 8vw, 6rem);
+}
+
+.hero-content {
+    max-width: 46rem;
+}
+
+.hero-label {
+    margin: 0;
+    color: var(--color-link);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    margin-block: var(--space-md);
+    font-size: clamp(1.875rem, 5.5vw, 4rem);
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+}
+
+.hero-description {
+    max-width: 60ch;
+    margin: 0;
+    color: var(--color-link);
+    font-size: clamp(1rem, 0.95rem + 0.5vw, 1.25rem);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm) var(--space-lg);
+    margin-top: var(--space-lg);
+}
+
+.hero-link {
+    padding-block: 0.625rem;
+    font-weight: 600;
+}
+
+.hero-link:first-child {
+    padding-inline: var(--space-md);
+    border-radius: var(--radius-md);
+    background-color: var(--color-link);
+    color: var(--color-background);
+    outline-color: var(--color-link);
+}
+
+.hero-link:first-child:not(:hover, :focus-visible) {
+    text-decoration: none;
+}
