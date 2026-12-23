@@ -50,9 +50,11 @@ A página inicial mantém as seguintes seções:
 
 Cada projeto web tem uma página em `projetos/` para reunir
 a descrição, a apresentação técnica e a disponibilidade dos
-quatro recursos. As páginas iniciais são
-`projetos/imperio-das-pecas.html` e `projetos/loja-de-joias.html`.
-A vitrine preserva a prévia dos quatro recursos de cada projeto.
+quatro recursos. A vitrine apresenta os projetos nesta ordem:
+
+1. Império das Peças — `projetos/imperio-das-pecas.html`.
+2. Loja de joias — `projetos/loja-de-joias.html`.
+3. Juriscontábil — `projetos/juriscontabil.html`.
 
 A página `backend-e-banco-de-dados.html` reúne todos os estudos
 de backend e banco de dados. Cada tema tem uma seção própria.
@@ -65,12 +67,16 @@ ao início ou à seção de origem, em `index.html#projetos` ou
 `index.html#backend-e-banco-de-dados`. O índice de temas da
 página de backend usa âncoras no próprio documento.
 
-Em uma etapa posterior, cada projeto na vitrine terá um link
-para sua página. Os estudos manterão os elementos `details` e
-`summary` e receberão links para as âncoras da página de backend
+Na vitrine, cada `article` contém um único link que ocupa a linha
+inteira e abre a página do projeto. Os quatro recursos são prévias
+informativas. Quando disponíveis, seus links ficarão na página
+individual.
+
+Cada `summary` abre ou recolhe seu `details`. Dentro do estudo
+expandido, um link leva à seção correspondente da página de backend
 (`#sql-e-postgresql`, `#modelagem-de-banco-de-dados`,
-`#nodejs-e-express` e `#apis-rest`). A navegação funcionará
-sem JavaScript.
+`#nodejs-e-express` e `#apis-rest`). A navegação usa HTML nativo
+e funciona sem JavaScript.
 
 ## 5. Apresentação dos projetos
 
@@ -124,6 +130,14 @@ Entregáveis planejados:
 - Vídeo de apresentação técnica.
 - Referência ao projeto comercial, quando disponível
   e autorizada.
+
+### 6.3. Juriscontábil
+
+Site planejado para um escritório de contabilidade.
+O desenvolvimento ainda não começou. As tecnologias ainda
+não foram informadas e os quatro recursos estão indisponíveis.
+
+### 6.4. Cuidados com os projetos comerciais
 
 Os projetos comerciais originais deverão permanecer
 separados das versões demonstrativas.
@@ -207,7 +221,7 @@ A primeira versão deverá conter:
 - Apresentação profissional.
 - Navegação entre seções.
 - Estrutura reutilizável de projetos.
-- Espaço para os dois projetos iniciais.
+- Vitrine com três projetos web e suas páginas individuais.
 - Seção de estudos técnicos.
 - Informações de contato.
 - Layout responsivo.
