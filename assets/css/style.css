@@ -90,6 +90,17 @@ img {
     padding-block: var(--space-md);
 }
 
+.projects-container,
+.studies-container,
+.about-container {
+    padding-block: clamp(var(--space-lg), 4vw, 3rem);
+}
+
+.section-title {
+    font-size: clamp(1.625rem, 3vw, 2.25rem);
+    letter-spacing: -0.025em;
+}
+
 /* Cabeçalho e navegação */
 .site-header {
     border-bottom: var(--border-default);
@@ -127,6 +138,13 @@ img {
     text-decoration: none;
 }
 
+@media (max-width: 27rem) {
+    .nav-list {
+        display: grid;
+        grid-template-columns: 1fr auto;
+    }
+}
+
 /* Hero */
 .hero {
     border-bottom: var(--border-default);
@@ -151,7 +169,7 @@ img {
 
 .hero-title {
     margin-block: var(--space-md);
-    font-size: clamp(1.875rem, 5.5vw, 4rem);
+    font-size: clamp(2.125rem, 5.5vw, 4rem);
     line-height: 1.1;
     letter-spacing: -0.035em;
     text-wrap: balance;
@@ -190,14 +208,8 @@ img {
 }
 
 /* Projetos */
-.projects-container {
-    padding-block: clamp(var(--space-lg), 5vw, 4rem);
-}
-
 .projects .section-title {
     margin: 0 0 var(--space-md);
-    font-size: clamp(1.75rem, 3vw, 2.25rem);
-    letter-spacing: -0.025em;
 }
 
 .projects-list {
@@ -239,7 +251,7 @@ img {
 
 .project-resources {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: var(--space-md);
     margin: 0;
     padding: 0;
@@ -256,11 +268,12 @@ img {
 .resource-title {
     font-size: 0.9375rem;
     font-weight: 600;
+    overflow-wrap: break-word;
 }
 
 @media (min-width: 44rem) {
     .project-resources {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(4, 1fr);
     }
 }
 
@@ -272,14 +285,8 @@ img {
 }
 
 /* Backend e banco de dados */
-.studies-container {
-    padding-block: clamp(var(--space-lg), 5vw, 4rem);
-}
-
 .technical-studies .section-title {
     margin: 0;
-    font-size: clamp(1.75rem, 3vw, 2.25rem);
-    letter-spacing: -0.025em;
     text-wrap: balance;
 }
 
@@ -347,14 +354,8 @@ img {
 }
 
 /* Sobre mim */
-.about-container {
-    padding-block: clamp(var(--space-lg), 5vw, 4rem);
-}
-
 .about .section-title {
     margin: 0 0 var(--space-lg);
-    font-size: clamp(1.75rem, 3vw, 2.25rem);
-    letter-spacing: -0.025em;
 }
 
 .about-content,
