@@ -345,3 +345,72 @@ img {
     color: var(--color-link);
     font-size: 0.875rem;
 }
+
+/* Sobre mim */
+.about-container {
+    padding-block: clamp(var(--space-lg), 5vw, 4rem);
+}
+
+.about .section-title {
+    margin: 0 0 var(--space-lg);
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    letter-spacing: -0.025em;
+}
+
+.about-content,
+.footer-container {
+    display: grid;
+    gap: var(--space-lg) clamp(var(--space-lg), 6vw, 5rem);
+}
+
+@media (min-width: 48rem) {
+    .about-content,
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.about-description {
+    max-width: 60ch;
+    margin: 0;
+    font-size: clamp(1rem, 1.5vw, 1.125rem);
+}
+
+.about-details h3 {
+    margin: 0 0 var(--space-sm);
+    font-size: 1.125rem;
+}
+
+.about-details p {
+    margin: 0 0 var(--space-lg);
+}
+
+.about-interests {
+    margin: 0;
+    padding-inline-start: var(--space-md);
+}
+
+/* Rodapé */
+.site-footer {
+    border-top: var(--border-default);
+    color: var(--color-link);
+    font-size: 0.9375rem;
+}
+
+.footer-container {
+    padding-block: var(--space-lg);
+}
+
+.footer-brand p,
+.footer-contact p {
+    margin: 0;
+}
+
+.footer-brand p:first-child,
+.footer-contact h2 {
+    margin: 0 0 var(--space-sm);
+    color: var(--color-text);
+    font-size: var(--font-size-base);
+    font-weight: 600;
+    line-height: var(--line-height-heading);
+}
