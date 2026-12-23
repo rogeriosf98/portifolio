@@ -297,6 +297,66 @@ img {
     }
 }
 
+/* Páginas individuais de projetos */
+.project-page {
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.project-intro h1 {
+    margin: 0 0 var(--space-sm);
+    font-size: clamp(2.125rem, 5vw, 3.5rem);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+}
+
+.project-intro .project-description {
+    max-width: 60ch;
+    color: var(--color-link);
+    font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+.project-highlights {
+    padding-block: var(--space-lg);
+    border-block: var(--border-default);
+}
+
+.project-highlights .section-title {
+    margin: 0 0 var(--space-lg);
+}
+
+.project-highlights .resource-title {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+}
+
+.project-detail {
+    display: grid;
+    gap: var(--space-sm) var(--space-lg);
+}
+
+.project-detail h2 {
+    margin: 0;
+    font-size: 1.125rem;
+}
+
+.project-detail p {
+    max-width: 65ch;
+    margin: 0;
+}
+
+@media (max-width: 22rem) {
+    .project-highlights .project-resources {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 48rem) {
+    .project-detail {
+        grid-template-columns: 1fr 2fr;
+    }
+}
+
 /* Backend e banco de dados */
 .technical-studies .section-title {
     margin: 0;

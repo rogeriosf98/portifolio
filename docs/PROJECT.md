@@ -105,6 +105,27 @@ projetos sem alterações significativas na estrutura.
 Recursos ainda indisponíveis deverão ser identificados
 claramente, sem links quebrados ou informações falsas.
 
+### 5.1. Padrão das páginas individuais
+
+As páginas de `projetos/` compartilham a seguinte ordem de leitura:
+
+1. Cabeçalho com links para o portfólio e a seção de projetos.
+2. Nome e descrição breve do projeto.
+3. Grade com os quatro recursos e seus estados de disponibilidade.
+4. Contexto do projeto e informações confirmadas sobre seu andamento.
+5. Tecnologias e documentação técnica em seções distintas.
+6. Rodapé com a identidade do portfólio e o contato.
+
+O bloco de páginas individuais em `assets/css/style.css` reutiliza
+o container, a tipografia e as cores da vitrine. A grade de recursos
+fica entre dois separadores e passa de quatro para duas ou uma
+coluna conforme a largura disponível. Em telas menores, cada título
+de detalhe fica acima do texto correspondente.
+
+Novas páginas seguem a estrutura de `.project-page`, com
+`.project-intro`, `.project-highlights` e seções `.project-detail`.
+Os recursos permanecem como texto até terem destinos confirmados.
+
 ## 6. Projetos iniciais
 
 ### 6.1. Império das Peças
